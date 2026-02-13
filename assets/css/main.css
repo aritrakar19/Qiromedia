@@ -932,7 +932,13 @@ section,
 
 .hero:before {
   content: "";
-  background: color-mix(in srgb, var(--background-color), transparent 30%);
+  background: linear-gradient(
+  90deg,
+  #AD071A 0%,
+  #D21051 50%,
+  #AD071A 100%
+);
+   opacity: 30%;
   position: absolute;
   inset: 0;
   z-index: 2;

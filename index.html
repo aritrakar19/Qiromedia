@@ -27,13 +27,24 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: Dewi
-  * Template URL: https://bootstrapmade.com/dewi-free-multi-purpose-html-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <style>
+    .service-item .overlay {
+      transition: all 0.3s ease;
+    }
+    .service-item:hover .overlay {
+      background-color: rgba(0, 0, 0, 0.7) !important;
+    }
+    .service-item {
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .service-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+  </style>
+
+
 </head>
 
 <body class="index-page">
@@ -44,7 +55,7 @@
       <a href="index.html" class="logo d-flex align-items-center me-auto">
         <!-- Uncomment the line below if you also wish to use an image logo -->
         <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">Dewi</h1>
+        <h1 class="sitename">Qiromedia</h1>
       </a>
 
       <nav id="navmenu" class="navmenu">
@@ -100,44 +111,63 @@
     </section><!-- /Hero Section -->
 
     <!-- About Section -->
-    <section id="about" class="about section">
+   <section id="about" class="about section">
 
-      <div class="container">
+  <div class="container">
 
-        <div class="row gy-4">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3>Voluptatem dignissimos provident laboris nisi ut aliquip ex ea commodo</h3>
-            <img src="assets/img/about.jpg" class="img-fluid rounded-4 mb-4" alt="">
-            <p>Ut fugiat ut sunt quia veniam. Voluptate perferendis perspiciatis quod nisi et. Placeat debitis quia recusandae odit et consequatur voluptatem. Dignissimos pariatur consectetur fugiat voluptas ea.</p>
-            <p>Temporibus nihil enim deserunt sed ea. Provident sit expedita aut cupiditate nihil vitae quo officia vel. Blanditiis eligendi possimus et in cum. Quidem eos ut sint rem veniam qui. Ut ut repellendus nobis tempore doloribus debitis explicabo similique sit. Accusantium sed ut omnis beatae neque deleniti repellendus.</p>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
-            <div class="content ps-0 ps-lg-5">
-              <p class="fst-italic">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                magna aliqua.
-              </p>
-              <ul>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
-              </ul>
-              <p>
-                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
-              </p>
+    <div class="row gy-4">
+      
+      <!-- Left Side -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <h3>About Qiro</h3>
 
-              <div class="position-relative mt-4">
-                <img src="assets/img/about-2.jpg" class="img-fluid rounded-4" alt="">
-                <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
-              </div>
-            </div>
-          </div>
-        </div>
+        <img src="assets/img/about.jpg" class="img-fluid rounded-4 mb-4" alt="About Qiro Media">
 
+        <p>
+          Qiro Media is a premium digital platform crafted to fulfil every digital requirement of a modern brand.
+        </p>
+
+        <p>
+          We specialise in website development, brand building, social media strategy, design, and high-quality creative production — delivering cohesive digital experiences that feel refined, intentional, and timeless.
+        </p>
+
+        <p>
+          Our work is rooted in clarity and precision. Every element we create is designed to elevate brand presence, strengthen identity, and communicate value with subtle confidence. We believe luxury lies not in excess, but in detail, consistency, and thoughtful execution.
+        </p>
       </div>
 
-    </section><!-- /About Section -->
+      <!-- Right Side -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+        <div class="content ps-0 ps-lg-5">
+
+          <p class="fst-italic">
+            Refined creativity. Enduring brands.
+          </p>
+
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> <span>Premium Website Development</span></li>
+            <li><i class="bi bi-check-circle-fill"></i> <span>Strategic Brand Building & Identity Design</span></li>
+            <li><i class="bi bi-check-circle-fill"></i> <span>Creative Social Media Strategy & Content Production</span></li>
+          </ul>
+
+          <p>
+            At Qiro Media, we partner with brands that value quality over noise. From concept to completion, we offer a seamless, end-to-end digital solution that allows brands to grow with distinction and credibility.
+          </p>
+
+          <div class="position-relative mt-4">
+            <img src="assets/img/about-2.jpg" class="img-fluid rounded-4" alt="Qiro Media Creative Work">
+            <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
 
     <!-- Stats Section -->
     <section id="stats" class="stats section light-background">
@@ -195,72 +225,174 @@
     <!-- Services Section -->
     <section id="services" class="services section">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
-        <p>Featured Srvices<br></p>
-      </div><!-- End Section Title -->
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Services</h2>
+    <p>SECTORS WE SERVE</p>
+  </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-5">
+    <div class="swiper init-swiper">
+      <script type="application/json" class="swiper-config">
+        {
+          "loop": true,
+          "speed": 600,
+          "autoplay": {
+            "delay": 3000,
+            "pauseOnMouseEnter": true
+          },
+          "slidesPerView": "auto",
+          "centeredSlides": false,
+          "pagination": {
+            "el": ".swiper-pagination",
+            "type": "bullets",
+            "clickable": true
+          },
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
+          "breakpoints": {
+            "320": {
+              "slidesPerView": 1,
+              "spaceBetween": 20
+            },
+            "768": {
+              "slidesPerView": 2,
+              "spaceBetween": 30
+            },
+            "1024": {
+              "slidesPerView": 3,
+              "spaceBetween": 40
+            }
+          }
+        }
+      </script>
+      <div class="swiper-wrapper">
 
-          <div class="col-xl-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
-            <div class="service-item">
-              <div class="img">
-                <img src="assets/img/services-1.jpg" class="img-fluid" alt="">
+        <!-- Service Item 1 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-1.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-briefcase text-white"></i>
               </div>
-              <div class="details position-relative">
-                <div class="icon">
-                  <i class="bi bi-activity"></i>
-                </div>
-                <a href="service-details.html" class="stretched-link">
-                  <h3>Nesciunt Mete</h3>
-                </a>
-                <p>Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis.</p>
-              </div>
+              <h3 class="text-white mb-2">Business & Corporate</h3>
+              <p class="text-white-50 mb-3">Strategic solutions for professional growth and branding.</p>
+              <a href="business-corporate.html" class="btn btn-outline-light">Explore Sector</a>
             </div>
-          </div><!-- End Service Item -->
+          </div>
+        </div><!-- End Service Item -->
 
-          <div class="col-xl-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
-            <div class="service-item">
-              <div class="img">
-                <img src="assets/img/services-2.jpg" class="img-fluid" alt="">
+        <!-- Service Item 2 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-2.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-building text-white"></i>
               </div>
-              <div class="details position-relative">
-                <div class="icon">
-                  <i class="bi bi-broadcast"></i>
-                </div>
-                <a href="service-details.html" class="stretched-link">
-                  <h3>Eosle Commodi</h3>
-                </a>
-                <p>Ut autem aut autem non a. Sint sint sit facilis nam iusto sint. Libero corrupti neque eum hic non ut nesciunt dolorem.</p>
-              </div>
+              <h3 class="text-white mb-2">Hospitality & Travel</h3>
+              <p class="text-white-50 mb-3">Immersive experiences for travel and hospitality brands.</p>
+              <a href="hospitality-travel.html" class="btn btn-outline-light">Explore Sector</a>
             </div>
-          </div><!-- End Service Item -->
+          </div>
+        </div><!-- End Service Item -->
 
-          <div class="col-xl-4 col-md-6" data-aos="zoom-in" data-aos-delay="400">
-            <div class="service-item">
-              <div class="img">
-                <img src="assets/img/services-3.jpg" class="img-fluid" alt="">
+        <!-- Service Item 3 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-3.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-cart text-white"></i>
               </div>
-              <div class="details position-relative">
-                <div class="icon">
-                  <i class="bi bi-easel"></i>
-                </div>
-                <a href="service-details.html" class="stretched-link">
-                  <h3>Ledo Markt</h3>
-                </a>
-                <p>Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.</p>
-              </div>
+              <h3 class="text-white mb-2">Retail & Consumer Brands</h3>
+              <p class="text-white-50 mb-3">Engaging designs for consumer-focused retail businesses.</p>
+              <a href="retail-consumer.html" class="btn btn-outline-light">Explore Sector</a>
             </div>
-          </div><!-- End Service Item -->
+          </div>
+        </div><!-- End Service Item -->
 
-        </div>
+        <!-- Service Item 4 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-4.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-house text-white"></i>
+              </div>
+              <h3 class="text-white mb-2">Real Estate & Infrastructure</h3>
+              <p class="text-white-50 mb-3">Premium visuals for property and development projects.</p>
+              <a href="real-estate-infrastructure.html" class="btn btn-outline-light">Explore Sector</a>
+            </div>
+          </div>
+        </div><!-- End Service Item -->
 
-      </div>
+        <!-- Service Item 5 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-5.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-heart text-white"></i>
+              </div>
+              <h3 class="text-white mb-2">Healthcare & Wellness</h3>
+              <p class="text-white-50 mb-3">Trustworthy platforms for health and wellness services.</p>
+              <a href="healthcare-wellness.html" class="btn btn-outline-light">Explore Sector</a>
+            </div>
+          </div>
+        </div><!-- End Service Item -->
 
-    </section><!-- /Services Section -->
+        <!-- Service Item 6 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-6.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-book text-white"></i>
+              </div>
+              <h3 class="text-white mb-2">Education & Institutions</h3>
+              <p class="text-white-50 mb-3">Innovative tools for learning and educational institutions.</p>
+              <a href="education-institutions.html" class="btn btn-outline-light">Explore Sector</a>
+            </div>
+          </div>
+        </div><!-- End Service Item -->
+
+        <!-- Service Item 7 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-7.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-camera text-white"></i>
+              </div>
+              <h3 class="text-white mb-2">Creative, Media & Entertainment</h3>
+              <p class="text-white-50 mb-3">Dynamic content for creative and entertainment industries.</p>
+              <a href="creative-media-entertainment.html" class="btn btn-outline-light">Explore Sector</a>
+            </div>
+          </div>
+        </div><!-- End Service Item -->
+
+        <!-- Service Item 8 -->
+        <div class="swiper-slide">
+          <div class="service-item position-relative overflow-hidden" style="background-image: url('assets/img/services-8.jpg'); background-size: cover; background-position: center; height: 400px;">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-end p-4">
+              <div class="icon mb-2">
+                <i class="bi bi-cpu text-white"></i>
+              </div>
+              <h3 class="text-white mb-2">Technology & Digital Products</h3>
+              <p class="text-white-50 mb-3">Cutting-edge solutions for tech and digital ventures.</p>
+              <a href="technology-digital-products.html" class="btn btn-outline-light">Explore Sector</a>
+            </div>
+          </div>
+        </div><!-- End Service Item -->
+
+      <!-- </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div> -->
+
+  </div>
+
+</section><!-- /Services Section -->
+
 
     <!-- Clients Section -->
     <section id="clients" class="clients section light-background">
@@ -964,7 +1096,7 @@
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6 footer-about">
           <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">Dewi</span>
+            <span class="sitename">Qiromedia</span>
           </a>
           <div class="footer-contact pt-3">
             <p>A108 Adam Street</p>
@@ -1017,7 +1149,7 @@
     </div>
 
     <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Dewi</strong> <span>All Rights Reserved</span></p>
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Qiromedia</strong> <span>All Rights Reserved</span></p>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
